@@ -1,0 +1,5 @@
+node_modules/
+preview*.png
+*.local.json
+.env*
+preview.local.svg
